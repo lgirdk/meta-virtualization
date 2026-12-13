@@ -6,6 +6,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=62e1e33aebac5b1bc9fc48a866e2f61b \
 
 SRC_URI = "http://download.savannah.nongnu.org/releases/oath-toolkit/oath-toolkit-${PV}.tar.gz \
            file://0001-oath-fix-macro-definition-error.patch \
+           file://CVE-2026-109117.patch \
 "
 
 S = "${WORKDIR}/${BPN}-toolkit-${PV}"
